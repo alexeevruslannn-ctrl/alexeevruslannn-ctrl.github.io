@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[18157,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/0q2yuqoh~47z0.js"],"StoreHeader"]
+3:I[18157,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/0q2yuqoh~47z0.js"],"ProductDetails"]
+4:I[97367,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"min-h-screen bg-[#f5f7fb] text-slate-950","children":[["$","$L2",null,{}],["$","section",null,{"className":"mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8","children":["$","$L3",null,{"product":{"slug":"samsung-galaxy-s25-ultra-12-512-titanium-gray","image":"/products/galaxy-s25-ultra.svg","title":"Samsung Galaxy S25 Ultra 12/512 ГБ Titanium Gray","category":"Смартфоны","price":"129 990 ₽","oldPrice":"139 990 ₽","badge":"Флагман","availability":"В наличии в шоуруме","rating":4.7,"reviews":58,"shortSpecs":"6.8″ · 12/512 ГБ · 200 Мп","specs":["AMOLED 6.8 дюйма","Память 12/512 ГБ","Камера 200 Мп","Перо S Pen","Флагманская производительность"],"description":"Android-флагман для тех, кто хочет топовый экран, мощную камеру и максимум функций."}}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0q2yuqoh~47z0.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"EEE3zrbIIjbJRsV4xiZGa"}
+6:null

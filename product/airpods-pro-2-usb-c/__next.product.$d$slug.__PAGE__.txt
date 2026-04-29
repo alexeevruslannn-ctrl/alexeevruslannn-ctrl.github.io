@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[18157,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/0q2yuqoh~47z0.js"],"StoreHeader"]
+3:I[18157,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/0q2yuqoh~47z0.js"],"ProductDetails"]
+4:I[97367,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"min-h-screen bg-[#f5f7fb] text-slate-950","children":[["$","$L2",null,{}],["$","section",null,{"className":"mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8","children":["$","$L3",null,{"product":{"slug":"airpods-pro-2-usb-c","image":"/products/airpods-pro.svg","title":"AirPods Pro 2 USB‑C","category":"Наушники","price":"24 990 ₽","badge":"Топ","availability":"В наличии","rating":4.9,"reviews":214,"shortSpecs":"ANC · Adaptive Audio · USB‑C","specs":["Активное шумоподавление","Адаптивный режим прозрачности","Кейс USB‑C","До 30 часов работы с кейсом","Простая интеграция с Apple-экосистемой"],"description":"Премиальные TWS-наушники с отличным шумодавом, узнаваемым комфортом и быстрой синхронизацией."}}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0q2yuqoh~47z0.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"EEE3zrbIIjbJRsV4xiZGa"}
+6:null

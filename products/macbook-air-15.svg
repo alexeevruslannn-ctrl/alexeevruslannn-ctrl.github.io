@@ -1,0 +1,16 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1200" rx="120" fill="#F4F7FB"/>
+  <circle cx="250" cy="220" r="170" fill="#E0E7FF"/>
+  <path d="M250 310L860 230C896 225 926 252 930 288L960 560H372C340 560 313 537 310 505L250 310Z" fill="#D6D8DC"/>
+  <path d="M295 325L845 265C867 262 886 278 889 300L909 520H380C358 520 339 503 336 481L295 325Z" fill="url(#screen)"/>
+  <path d="M180 650H1020L900 770H300L180 650Z" fill="#C8CBD1"/>
+  <rect x="480" y="665" width="240" height="20" rx="10" fill="#B2B7C1"/>
+  <rect x="130" y="900" width="940" height="120" rx="40" fill="white"/>
+  <text x="180" y="972" font-family="Arial, sans-serif" font-size="46" font-weight="700" fill="#111827">MacBook Air 15</text>
+  <defs>
+    <linearGradient id="screen" x1="336" y1="265" x2="909" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+</svg>
